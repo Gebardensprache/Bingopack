@@ -1,0 +1,13 @@
+name = "KessokuTeaTime Bingopack"
+author = "KessokuTeaTime"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b3464b2621691e22542bfbae83a8a2d99b5645b53825f9d54d47bb6af5dc8b5b"
+
+[versions]
+fabric = "0.19.3"
+minecraft = "26.1.2"

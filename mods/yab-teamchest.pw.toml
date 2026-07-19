@@ -1,0 +1,13 @@
+name = "Yet Another Bingo - Team Chest"
+filename = "YetAnotherBingo-TeamChest-mc26.1-1.3.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LzfWcB6J/versions/wqANZlNT/YetAnotherBingo-TeamChest-mc26.1-1.3.1.jar"
+hash-format = "sha512"
+hash = "3638d6f1e638af9de9ca3eb99717d850d8d4e39b596cf32090a84f9a64c045a3300acee17221d72acd004728f6b1a64c3528cf35db728a64463416c2d64ef47a"
+
+[update]
+[update.modrinth]
+mod-id = "LzfWcB6J"
+version = "wqANZlNT"

@@ -1,0 +1,13 @@
+name = "Craft Config Lib"
+filename = "craft_config-1.1.12+26.1-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/pqvUbuK1/versions/6xbqAnTs/craft_config-1.1.12%2B26.1-fabric.jar"
+hash-format = "sha512"
+hash = "1e482ed3c84eb55140630d2972086d405e8b522b4a6a6138f48f82b3e332bf55e037dbda57d0730ec38aa636c3146c2a6fbc378d2b55d0429da42cd9de1ae5c0"
+
+[update]
+[update.modrinth]
+mod-id = "pqvUbuK1"
+version = "6xbqAnTs"

@@ -1,0 +1,11 @@
+{
+  "activePresetId": "06d41a64-835f-4b28-adfd-bc8525603c6e",
+  "presets": [
+    {
+      "id": "06d41a64-835f-4b28-adfd-bc8525603c6e",
+      "name": "Default",
+      "scope": "DEFAULT",
+      "worldIds": []
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+name = "Yet Another Bingo"
+filename = "bingo-2.12.1+mc26.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mHeNceaH/versions/tw6p46xL/bingo-2.12.1%2Bmc26.1.jar"
+hash-format = "sha512"
+hash = "0cf26b58c428ef14ae1da61d9d8949feb87aa001e3cc91dcf45ea490ae4b7a0298e931b1a84e29e83f7bfed16bb022aed40ab75d3c925197f25e6b6cd975197a"
+
+[update]
+[update.modrinth]
+mod-id = "mHeNceaH"
+version = "tw6p46xL"

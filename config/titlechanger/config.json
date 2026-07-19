@@ -1,0 +1,22 @@
+{
+  "generalSettings": {
+    "enabled": true,
+    "title": "KessokuTeaTime Bingopack* %mcver% | %playername% | %hitokoto%",
+    "updateInterval": 1000,
+    "randomTitle": false,
+    "randomTitles": []
+  },
+  "placeholderSettings": {
+    "defaultTimeFormat": "yyyy-MM-dd HH:mm:ss",
+    "playTimeFormat": "%h:%m:%s"
+  },
+  "iconSettings": {
+    "enabled": false,
+    "icon": "example.png",
+    "randomIcons": false
+  },
+  "splashTextSettings": {
+    "enabled": false,
+    "mode": "REPLACE"
+  }
+}

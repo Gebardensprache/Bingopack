@@ -1,0 +1,16 @@
+name = "Random Bone Meal Flowers"
+filename = "randombonemealflowers-26.1.2-4.7.jar"
+side = "server"
+
+[option]
+optional = true
+
+[download]
+url = "https://cdn.modrinth.com/data/17enPZMC/versions/GahMS1La/randombonemealflowers-26.1.2-4.7.jar"
+hash-format = "sha512"
+hash = "f3f58ffb16e6f1c7e19083600074575af95cc8dae1463d3b0084a9e2172ea40d305847bb3bc2e58bc7cd412dee65141406777fd2288ccbb1062a638a394ee4e6"
+
+[update]
+[update.modrinth]
+mod-id = "17enPZMC"
+version = "GahMS1La"

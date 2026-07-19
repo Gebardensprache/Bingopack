@@ -1,0 +1,46 @@
+{
+    "winCondition": {
+        "type": "infinite"
+    },
+    "cards": [
+        {
+            "goal": {
+                "type": "lines",
+                "lines": 1
+            },
+            "itemDistribution": [
+                0,
+                1,
+                5,
+                10,
+                9
+            ],
+            "itemFilter": "-tedious -unobtainable",
+            "isLockoutMode": false,
+            "isInventoryMode": false,
+            "isHiddenItemsMode": false,
+            "isConsumeItemsMode": false
+        }
+    ],
+    "stalemateBehavior": "REROLL_CARD",
+    "endGameWhen": {
+        "type": "teams_win",
+        "teams": 3
+    },
+    "timeLimit": "PT15M",
+    "isElytra": false,
+    "isNightVision": true,
+    "isUnlockRecipes": true,
+    "isPvpEnabled": false,
+    "isKeepInventory": false,
+    "spawnDimension": "minecraft:overworld",
+    "spawnDistance": 25,
+    "showRemainingTime": true,
+    "showCompletedItems": true,
+    "showCompletedLines": true,
+    "showLeadingTeam": true,
+    "showPreviewCard": true,
+    "showHiddenTiers": false,
+    "isPlayerKit": false,
+    "isTeamKit": false
+}

@@ -1,0 +1,13 @@
+name = "TitleChanger Next"
+filename = "titlechanger-fabric-2.2.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/yj80aoCz/versions/DtsmltpM/titlechanger-fabric-2.2.0.jar"
+hash-format = "sha512"
+hash = "ade589a61323f5135583f347b6e13bbd3e916aefd7a38f648e9db27ed65d38f03d225dd7e2ffd40c197eea5e10cd192eb551868db4d2ae6770e3fd8d09430603"
+
+[update]
+[update.modrinth]
+mod-id = "yj80aoCz"
+version = "DtsmltpM"
